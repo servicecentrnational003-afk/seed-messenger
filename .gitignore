@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.impeccable/
+*.jks
+*.db
+data/

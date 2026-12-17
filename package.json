@@ -1,0 +1,19 @@
+{
+  "name": "seed-messenger",
+  "version": "0.1.0",
+  "description": "Seed — E2E-мессенджер только для текста и фото, вступление по дереву приглашений",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "libsodium-wrappers-sumo": "^0.8.4",
+    "qrcode-generator": "^2.0.4",
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0"
+  }
+}

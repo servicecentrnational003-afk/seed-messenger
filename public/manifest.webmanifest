@@ -1,0 +1,11 @@
+{
+  "name": "Seed",
+  "short_name": "Seed",
+  "description": "Закрытый мессенджер: только текст и фото, сквозное шифрование",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1310",
+  "theme_color": "#0d1310",
+  "lang": "ru",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
